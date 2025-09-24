@@ -1,0 +1,100 @@
+:root {
+  --primary-color: hsl(3, 77%, 44%);
+  --background-gradient: linear-gradient(180deg, #EBF2FC 0%, #EEF8F9 100%);
+  --primary-background-color: white;
+  --primary-text-color: black;
+  --primary-border-color: #cfd1d6;
+  --primary-switch-inactive-color: hsl(0, 0%, 78%);
+  --primary-switch-inactive-hover-color: hsl(0, 0%, 60%);
+  --primary-switch-active-color: hsl(3, 77%, 44%);
+  --primary-switch-hover-color: hsl(3, 71%, 56%);
+  --primary-switch-thumb-color: hsl(0, 0%, 100%);
+}
+
+body.dark {
+  --primary-color: hsl(3, 71%, 56%);
+  --background-gradient: linear-gradient(180deg, #040918 0%, #091540 100%);
+  --primary-background-color: hsl(226, 25%, 17%);
+  --primary-text-color: white;
+  --primary-border-color: #484a4e;
+  --primary-switch-inactive-color: hsl(226, 11%, 37%);
+  --primary-switch-inactive-hover-color: hsl(0, 0%, 60%);
+  --primary-switch-hover-color: hsl(3, 86%, 64%);
+  --primary-switch-active-color: hsl(3, 71%, 56%);
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+body,
+div,
+img,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--primary-text-color);
+  padding: 0;
+  margin: 0;
+  font-family: "Noto Sans", sans-serif;
+}
+
+h2 {
+  font-weight: 800;
+  font-size: 30px;
+}
+
+h4 {
+  font-weight: 600;
+  font-size: 20px;
+}
+
+body {
+  background: var(--background-gradient);
+  width: 100%;
+  height: 100%;
+}
+
+section {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.hidden {
+  display: none;
+}
+
+.btn {
+  padding: 6px 12px;
+  border: 1px solid var(--primary-border-color);
+  border-radius: 50px;
+  font-size: 16px;
+}
+
+.btn:hover {
+  cursor: pointer;
+  background-color: var(--primary-border-color);
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+}
+
+.btn:focus {
+  border-color: var(--primary-color);
+  opacity: 1;
+}
+
+.btn.active {
+  background-color: var(--primary-color);
+  color: white;
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+}

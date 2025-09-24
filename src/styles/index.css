@@ -1,0 +1,254 @@
+.configurations-container{
+  background-color: var(--primary-background-color);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-left: auto;
+  margin-right: auto;
+  align-items: center;
+  padding: 15px;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+.theme-toggle {
+  display: relative;
+  cursor: pointer;
+  padding: 8px;
+  background-color: #edeeef;
+  border-radius: 10px;
+}
+
+.theme-icon {
+  position: relative;
+  top: 3px;
+}
+
+.theme-toggle:hover{
+  background-color: lightgray;
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+}
+
+/* Extensions Header and Filters */
+
+#extensions-header-group {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#extensions-header {
+  color: var(--primary-text-color)
+}
+
+.filter-chip {
+  background-color: var(--primary-background-color);
+  color: var(--primary-text-color);
+}
+
+/* Extension Items */
+
+#extensions-list {
+  display: grid;
+  grid-template-rows: repeat(auto-fill, minmax(1fr, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin: 40px 0;
+}
+
+.extension-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--primary-background-color);
+  color: var(--primary-text-color);
+  padding: 20px;
+  border-radius: 30px;
+  border: 0.1px solid var(--primary-border-color);
+  min-width: 0;
+  min-height: 0;
+}
+
+.extension-info {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  justify-content: start;
+  align-items: start;
+}
+
+.extension-info-text-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.extension-actions {
+  display: flex;
+  margin-top: 30px;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.btn-remove {
+  background-color: var(--primary-background-color);
+  color: var(--primary-text-color);
+}
+
+.btn-remove:hover {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+/* Components */
+/* The switch - the box around the slider */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 30px;
+}
+
+/* Hide default HTML checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* The slider */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: var(--primary-switch-inactive-color);
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+/* Switch thumb */
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 24px;
+  width: 24px;
+  left: 4px;
+  bottom: 3.3px;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+input:hover+.slider{
+  background-color: var(--primary-switch-inactive-hover-color);
+}
+
+input:checked+.slider {
+  background-color: var(--primary-switch-active-color);
+}
+
+input:checked:hover+.slider{
+  background-color: var(--primary-switch-hover-color);
+}
+
+input:focus+.slider {
+  /* box-shadow: 0 0 10px #c2241c; */
+  border-color: 0px yellow;
+}
+
+.toggle-active:focus-within .slider {
+  border-color: yellow;
+}
+
+input:checked+.slider:before {
+  -webkit-transform: translateX(28px);
+  -ms-transform: translateX(28px);
+  transform: translateX(28px);
+}
+
+/* Rounded sliders */
+
+.slider.round {
+  border-radius: 20px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+
+.container {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media only screen and (max-width: 768px)
+{
+  #extensions-list {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  #extensions-header-group {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  #extensions-header {
+    font-size: 35px;
+    text-align: center;
+  }
+
+  .extension-name {
+    font-size: 16px;
+  }
+
+  .extension-desc {
+    font-size: 14px;
+  }
+}
+
+@media only screen and (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+
+  .extension-name {
+    font-size: 16px;
+  }
+
+  .extension-desc {
+    font-size: 14px;
+  }
+}
+
+@media only screen and (min-width: 1024px) {
+  .container {
+    max-width: 1024px;
+  }
+
+  .extension-name {
+    font-size: 22px;
+  }
+
+  .extension-desc {
+    font-size: 16px;
+  }
+}
+
+@media only screen and (min-width: 1280px) {
+  .container {
+    max-width: 1280px;
+  }
+}
+
+@media only screen and (min-width: 1536px) {
+  .container {
+    max-width: 1536px;
+  }
+}
